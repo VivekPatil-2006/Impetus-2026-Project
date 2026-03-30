@@ -109,3 +109,18 @@
 | **State Analyst** | 💻 Web Portal | Monitors analytics, trends, and policy impact at a state level. |
 
 ---
+
+
+* Waste reports are handled manually  
+* Routes are fixed, not optimized  
+* Drivers are assigned inefficiently (& no tracking if they actually collect waste)  
+* No real-time monitoring of waste collection activities  
+* No prioritization of urgent or high-risk waste areas  
+* Lack of communication between citizens, drivers, and authorities  
+* Leads to fuel wastage, higher operational costs, and poor citizen experience
+
+"Every day, tons of waste remain uncollected—not because systems don’t exist, but because they are inefficient, reactive, and disconnected.
+
+What if waste management could become intelligent, real-time, and self-optimizing?
+
+We present EcoVation — an AI-powered smart waste management system that doesn't just collect waste, but thinks, decides, and optimizes operations in real time."
