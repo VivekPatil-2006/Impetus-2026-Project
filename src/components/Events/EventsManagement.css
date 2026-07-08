@@ -1,0 +1,238 @@
+.events-page {
+  background: #f2f4f8;
+  min-height: 100vh;
+  padding: 12px;
+}
+
+.events-error-banner,
+.events-success-banner {
+  border-radius: 10px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.events-error-banner {
+  background: #fdebea;
+  color: #9f2d2d;
+  border: 1px solid #f4c7c4;
+}
+
+.events-success-banner {
+  background: #e8f7ec;
+  color: #1f7a34;
+  border: 1px solid #bfe7c9;
+}
+
+.events-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.events-form-card,
+.events-list-card {
+  background: #fff;
+  border: 1px solid #dfe5ec;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+.events-form-card {
+  padding: 16px;
+}
+
+.events-list-card {
+  padding: 16px;
+  min-height: 420px;
+}
+
+.events-form-card h3,
+.events-list-card h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: #2c8d3e;
+  font-weight: 700;
+  border-bottom: 2px solid #e8f0e9;
+  padding-bottom: 8px;
+}
+
+.events-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.events-form label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1f2f46;
+}
+
+.events-form input {
+  width: 100%;
+  border: 1px solid #cfd6df;
+  border-radius: 9px;
+  background: #f7f9fb;
+  padding: 9px 12px;
+  font-size: 14px;
+  color: #172b44;
+}
+
+.events-form select {
+  width: 100%;
+  border: 1px solid #cfd6df;
+  border-radius: 9px;
+  background: #f7f9fb;
+  padding: 9px 12px;
+  font-size: 14px;
+  color: #172b44;
+}
+
+.events-form input:focus,
+.events-form select:focus {
+  outline: none;
+  border-color: #2c8d3e;
+  box-shadow: 0 0 0 3px rgba(44, 141, 62, 0.16);
+  background: #fff;
+}
+
+.events-add-btn {
+  margin-top: 8px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #3f9e4e 0%, #2c8d3e 100%);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.events-add-btn:hover:not(:disabled) {
+  filter: brightness(0.96);
+}
+
+.events-add-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.events-empty-state {
+  min-height: 280px;
+  display: grid;
+  place-items: center;
+  color: #7a8799;
+  text-align: center;
+}
+
+.events-empty-state i {
+  font-size: 44px;
+  margin-bottom: 8px;
+  color: #c5c9d0;
+}
+
+.events-list {
+  display: grid;
+  gap: 10px;
+}
+
+.event-row-card {
+  border: 1px solid #e1e6ee;
+  border-radius: 10px;
+  background: #fafbfd;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.event-date-pill {
+  background: #e8f3ea;
+  color: #2c8d3e;
+  border: 1px solid #b7ddbf;
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.event-row-content h4 {
+  margin: 0;
+  font-size: 15px;
+  color: #16263d;
+}
+
+.event-row-content p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #5a6d84;
+}
+
+.event-status {
+  margin-top: 6px;
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.event-status-scheduled {
+  background: #e8f3ea;
+  color: #2c8d3e;
+  border: 1px solid #b7ddbf;
+}
+
+.event-status-ongoing {
+  background: #e7f0ff;
+  color: #235fc4;
+  border: 1px solid #bdd3fb;
+}
+
+.event-status-completed {
+  background: #e8f7ec;
+  color: #1f7a34;
+  border: 1px solid #bfe7c9;
+}
+
+.event-status-cancelled {
+  background: #fdebea;
+  color: #9f2d2d;
+  border: 1px solid #f4c7c4;
+}
+
+.event-row-content i {
+  color: #2f8a3d;
+  margin-right: 5px;
+}
+
+.event-remove-btn {
+  border: none;
+  background: transparent;
+  color: #ea2727;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.event-remove-btn:hover {
+  color: #c81e1e;
+}
+
+@media (max-width: 920px) {
+  .events-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .event-row-card {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+}

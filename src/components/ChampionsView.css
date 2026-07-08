@@ -1,0 +1,246 @@
+.champions-page {
+  background: #f4f6f9;
+  min-height: 100vh;
+  padding: 18px;
+}
+
+.champions-error {
+  margin-bottom: 14px;
+  background: #fdecec;
+  color: #9f2d2d;
+  border: 1px solid #f2c7c7;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.champions-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.champion-kpi {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #d9dee7;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(22, 34, 51, 0.06);
+}
+
+.champion-kpi p {
+  margin: 0;
+  color: #50627a;
+  font-size: 18px;
+}
+
+.champion-kpi h3 {
+  margin: 4px 0 0;
+  font-size: 40px;
+  color: #102038;
+  line-height: 1;
+}
+
+.champion-kpi-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+
+.champion-kpi-green {
+  border-left: 4px solid #2c8d3e;
+}
+
+.champion-kpi-green .champion-kpi-icon {
+  background: #e8f3ea;
+  color: #2c8d3e;
+}
+
+.champion-kpi-blue {
+  border-left: 4px solid #2570d8;
+}
+
+.champion-kpi-blue .champion-kpi-icon {
+  background: #e9f2ff;
+  color: #2570d8;
+}
+
+.champions-main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+.champions-directory-card,
+.champions-activity-card {
+  background: #fff;
+  border: 1px solid #d9dee7;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(22, 34, 51, 0.06);
+  overflow: hidden;
+}
+
+.champions-directory-card h4,
+.champions-activity-card h4 {
+  margin: 0;
+  padding: 16px 22px;
+  color: #11233b;
+  font-size: 18px;
+  font-weight: 700;
+  border-bottom: 1px solid #e5e9f1;
+}
+
+.champions-activity-card h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.champions-activity-card h4 i {
+  color: #2c8d3e;
+  font-size: 18px;
+}
+
+.champions-table-wrap {
+  overflow-x: auto;
+}
+
+.champions-empty-state {
+  margin: 0;
+  padding: 16px 22px;
+  color: #5f7086;
+  font-size: 14px;
+}
+
+.champions-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.champions-table-wrap th,
+.champions-table-wrap td {
+  padding: 14px 22px;
+  border-bottom: 1px solid #e5e9f1;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.champions-table-wrap th {
+  color: #50627a;
+  font-size: 14px;
+  font-weight: 600;
+  background: #f8fafc;
+}
+
+.champions-table-wrap td {
+  color: #13243b;
+  font-size: 16px;
+}
+
+.champion-name {
+  font-weight: 600;
+}
+
+.champion-points {
+  color: #2c8d3e;
+  font-weight: 700;
+}
+
+.champion-performance {
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.performance-excellent {
+  background: #e4f4e7;
+  color: #2a8740;
+  border: 1px solid #b7ddbf;
+}
+
+.performance-good {
+  background: #e4eefb;
+  color: #256dc5;
+  border: 1px solid #b8d1f3;
+}
+
+.performance-average {
+  background: #fff4e1;
+  color: #cc830f;
+  border: 1px solid #f5d49f;
+}
+
+.champions-activity-list {
+  padding: 6px 18px 14px;
+}
+
+.champions-activity-item {
+  padding: 14px 0;
+  border-bottom: 1px solid #e5e9f1;
+}
+
+.champions-activity-item:last-child {
+  border-bottom: none;
+}
+
+.champions-activity-item h5 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  color: #11233b;
+}
+
+.champions-activity-item p {
+  margin: 0;
+  font-size: 16px;
+  color: #4f6278;
+}
+
+.champions-activity-item span {
+  margin-top: 5px;
+  display: inline-block;
+  font-size: 13px;
+  color: #738299;
+}
+
+@media (max-width: 1080px) {
+  .champions-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .champions-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .champions-page {
+    padding: 12px;
+  }
+
+  .champions-directory-card h4,
+  .champions-activity-card h4 {
+    font-size: 24px;
+  }
+
+  .champions-table-wrap th,
+  .champions-table-wrap td {
+    font-size: 16px;
+    padding: 12px 14px;
+  }
+
+  .champion-kpi p {
+    font-size: 15px;
+  }
+
+  .champion-kpi h3 {
+    font-size: 36px;
+  }
+}
